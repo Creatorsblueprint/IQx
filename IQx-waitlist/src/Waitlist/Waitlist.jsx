@@ -198,7 +198,18 @@ const FormContent = ({
               {message && <p className={message.includes("Successfully") ? styles.successMessage : styles.errorMessage}>{message}</p>}
             </div>
           </form>
-          <footer className={styles.poweredBy}>Powered by InteleQX™</footer>
+          <footer className={styles.poweredBy}>
+            Powered by InteleQX™{" "}
+            <span aria-hidden="true" style={{ opacity: 0.45, margin: "0 0.3rem" }}>·</span>{" "}
+            <a
+              href="https://daydream.ae"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ color: "inherit", textDecoration: "none", opacity: 0.72 }}
+            >
+              Built by Daydream
+            </a>
+          </footer>
         </>
       ) : (
         <motion.div className={styles.successBadge} initial={{ scale: 0.9, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}>
@@ -207,7 +218,18 @@ const FormContent = ({
           </div>
           <h2 className={styles.formTitle}>You’re on the list.</h2>
           <p className={styles.formSubtitle}>We’ll contact you when access opens.</p>
-          <footer className={styles.poweredBy}>Powered by InteleQX™</footer>
+          <footer className={styles.poweredBy}>
+            Powered by InteleQX™{" "}
+            <span aria-hidden="true" style={{ opacity: 0.45, margin: "0 0.3rem" }}>·</span>{" "}
+            <a
+              href="https://daydream.ae"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ color: "inherit", textDecoration: "none", opacity: 0.72 }}
+            >
+              Built by Daydream
+            </a>
+          </footer>
         </motion.div>
       )}
     </div>
